@@ -1,11 +1,18 @@
 # KAM: Underworld (KAM: Yer Altına İniş)
 
-> KAM is a 2D side-scrolling action RPG drawn from Turkic mythology, made by an independent developer in Türkiye. The young kam (shaman) Tolun takes his drum into the underworld to bring back his sister Ay Su's stolen kut, the life-force that keeps a person alive. Coming to iOS first (December 2026), then Android. English and Turkish.
+> KAM is a 2D side-scrolling action RPG drawn from Turkic mythology, made by an independent developer in Türkiye. The young kam (shaman) Tolun takes his drum into the underworld to bring back his sister Ay Su's stolen kut, the life-force that keeps a person alive. Out on iPhone (App Store) and PC (Windows, Mac, Linux on itch.io) in December 2026; Android later. English and Turkish.
 
 - Floors of Part 1 include the Black Forest (boss: Albastı), the Tamu River (boss: Deli Dumrul) and the Plain of Bones (balbal stones, Tepegöz).
 - Creatures come from Turkic folk tales (Albastı, Deli Dumrul, Tepegöz) and from Altai, Sakha, Tuva and Khakas stories; some are original.
 - Price: the first floor is free with no ads; the rest of the part unlocks with one payment. No subscriptions, no loot boxes, no paid power or currency.
 - The game's rules were made for the game and do not describe a real belief or ritual.
+
+## Where to get it
+
+- [App Store (iPhone)](https://apps.apple.com/app/id6837274587)
+- [itch.io (Windows, Mac, Linux; full game $6.99, free demo)](https://erdikoch.itch.io/kam-underworld)
+- [Game Jolt (free demo)](https://gamejolt.com/games/kam-underworld/1126995)
+- [IndieDB](https://www.indiedb.com/games/kam-underworld)
 
 ## Pages
 
