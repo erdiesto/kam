@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>KAM: Yer Altına İniş | Türk mitolojisi aksiyon RPG (iOS, Android)</title>
-<meta name="description" content="KAM, Türk mitolojisinden esinlenen iki boyutlu bir aksiyon RPG. Genç kam Tolun, davuluyla yer altına inip kız kardeşi Ay Su'nun kutunu geri getirmeye çalışır. Önce iOS'ta.">
+<title>KAM: Yer Altına İniş | Türk mitolojisi aksiyon RPG (iPhone, PC)</title>
+<meta name="description" content="KAM, Türk mitolojisinden esinlenen iki boyutlu bir aksiyon RPG. Genç kam Tolun, davuluyla yer altına inip kız kardeşi Ay Su'nun kutunu geri getirmeye çalışır. iPhone ve PC'de çıktı.">
 <link rel="canonical" href="https://erdiesto.github.io/kam/">
 <link rel="alternate" hreflang="tr" href="https://erdiesto.github.io/kam/">
 <link rel="alternate" hreflang="en" href="https://erdiesto.github.io/kam/en/">
@@ -39,83 +39,160 @@
   "applicationCategory": "Game",
   "inLanguage": ["tr", "en"],
   "playMode": "SinglePlayer",
-  "image": ["https://erdiesto.github.io/kam/img/og.jpg", "https://erdiesto.github.io/kam/img/kara-orman.jpg", "https://erdiesto.github.io/kam/img/tamu-irmagi.jpg"],
+  "image": ["https://erdiesto.github.io/kam/img/og.jpg", "https://erdiesto.github.io/kam/img/hero-tepegoz.jpg", "https://erdiesto.github.io/kam/img/kat2.jpg"],
   "sameAs": ["https://apps.apple.com/app/id6837274587", "https://erdikoch.itch.io/kam-underworld", "https://gamejolt.com/games/kam-underworld/1126995", "https://www.indiedb.com/games/kam-underworld"],
   "author": {"@type": "Person", "name": "Erdi Koç"},
   "keywords": "Türk mitolojisi, kam, şaman, Dede Korkut, Albastı, Deli Dumrul, Tepegöz, aksiyon RPG, yer altı"
 }
 </script>
 <style>
-:root{--bg:#f3f5f2;--fg:#1d2522;--muted:#5d6a65;--accent:#127c78;--card:#fff;--line:#ccd5d1}
-@media (prefers-color-scheme:dark){:root{--bg:#141a18;--fg:#e7ece9;--muted:#9aa8a2;--accent:#4fc4bd;--card:#1c2421;--line:#2c3733}}
+:root{--bg:#0d1716;--bg2:#13201e;--card:#172725;--fg:#eef3ef;--muted:#a9b8b2;--turq:#3fd0c4;--gold:#e0b04a;--line:#24413c}
 *{box-sizing:border-box}
-body{font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;margin:0;background:var(--bg);color:var(--fg)}
-.wrap{max-width:860px;margin:0 auto;padding:20px 16px 48px}
-nav{display:flex;flex-wrap:wrap;gap:14px;font-size:.95rem}
-nav a{color:var(--accent)}
-.hero{margin:18px 0 8px}
-.hero img{width:100%;height:auto;border-radius:12px;display:block}
-h1{font-size:clamp(1.6rem,4vw,2.3rem);line-height:1.2;margin:22px 0 6px}
-.lead{font-size:1.1rem;color:var(--fg)}
-.soon{display:inline-block;margin:6px 0 4px;padding:6px 12px;border-radius:999px;background:var(--accent);color:#fff;font-weight:600}
-h2{font-size:1.3rem;margin-top:2.2rem;color:var(--accent)}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-top:12px}
-figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
-figure img{width:100%;height:auto;display:block}
-figcaption{padding:8px 10px;font-size:.92rem;color:var(--muted)}
-dt{font-weight:700;margin-top:14px}
-dd{margin:4px 0 0}
-footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--line);color:var(--muted);font-size:.92rem}
-a{color:var(--accent)}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--turq)}
+img{max-width:100%;height:auto;display:block}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 18px;background:rgba(13,23,22,.82);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.top .brand{font-weight:800;letter-spacing:.12em;color:var(--fg);text-decoration:none}
+.top nav{display:flex;gap:16px;font-size:.92rem}
+.top nav a{color:var(--muted);text-decoration:none}
+.top nav a:hover{color:var(--fg)}
+.hero{position:relative}
+.hero .art{position:relative;height:min(78vh,52vw);min-height:420px;overflow:hidden}
+.hero .art img{width:100%;height:100%;object-fit:cover;object-position:20% 35%}
+.hero .art::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(13,23,22,0) 55%,var(--bg) 100%)}
+.hero .in{position:relative;z-index:1;max-width:1080px;margin:-70px auto 0;padding:0 20px}
+@media (max-width:700px){.hero .art{height:64vh}.hero .art img{object-position:40% 30%}.hero .in{margin-top:-40px}}
+.top .brand img{height:30px;width:auto}
+h1{margin:8px 0 6px;font-size:clamp(1.9rem,5vw,3rem);line-height:1.12}
+.lead{max-width:620px;font-size:1.12rem;color:#dfe8e3;margin:0 0 18px}
+.cta{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 20px;border-radius:12px;font-weight:700;text-decoration:none;min-height:48px}
+.btn.gold{background:var(--gold);color:#1b1406}
+.btn.ghost{border:1.5px solid var(--turq);color:var(--turq);background:rgba(13,23,22,.35)}
+.btn:hover{filter:brightness(1.08)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;padding:0;list-style:none;font-size:.88rem;color:var(--muted)}
+.chips li{padding:4px 10px;border:1px solid var(--line);border-radius:999px;background:rgba(13,23,22,.45)}
+.chips a{color:inherit}
+section{max-width:1080px;margin:0 auto;padding:56px 20px 0}
+h2{font-size:clamp(1.4rem,3vw,1.9rem);margin:0 0 14px}
+h2 small{display:block;font-size:.8rem;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:4px}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.feat{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.feat b{display:block;color:var(--turq);margin-bottom:4px;font-size:1.05rem}
+.feat p{margin:0;color:var(--muted);font-size:.97rem}
+.story{display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center}
+.story img{border-radius:16px;border:1px solid var(--line)}
+@media (max-width:760px){.story{grid-template-columns:1fr}}
+.floors{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+@media (max-width:900px){.floors{grid-template-columns:repeat(2,1fr)}}
+.floor{position:relative;margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--card)}
+.floor img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.floor figcaption{position:absolute;left:0;right:0;bottom:0;padding:28px 12px 12px;background:linear-gradient(180deg,transparent,rgba(8,14,13,.92));font-size:.92rem;color:var(--muted)}
+.floor figcaption b{display:block;color:var(--fg);font-size:1.02rem}
+.floor figcaption span{color:var(--gold);font-weight:700;font-size:.78rem;letter-spacing:.1em}
+.shots{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;-webkit-overflow-scrolling:touch}
+.shots img{flex:0 0 auto;width:min(560px,84vw);height:auto;border-radius:14px;border:1px solid var(--line);scroll-snap-align:start}
+.hint{color:var(--muted);font-size:.88rem;margin-top:6px}
+details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:0 0 10px}
+summary{cursor:pointer;font-weight:700}
+details p{margin:8px 0 2px;color:var(--muted)}
+.end{text-align:center;padding:64px 20px 8px}
+.end .cta{justify-content:center}
+footer{max-width:1080px;margin:48px auto 0;padding:20px;border-top:1px solid var(--line);color:var(--muted);font-size:.9rem;display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
+footer a{color:var(--muted)}
+.note{color:var(--muted);font-size:.85rem}
 </style>
 </head>
 <body>
-<div class="wrap">
-<nav aria-label="Site"><a href="en/" hreflang="en" lang="en">English</a><a href="destek.html">Destek</a><a href="gizlilik.html">Gizlilik</a><a href="kosullar.html">Koşullar</a></nav>
-
-<header>
-<h1>KAM: Yer Altına İniş</h1>
-<p class="lead">Türk mitolojisinden esinlenen iki boyutlu bir aksiyon RPG. Genç kam Tolun, kız kardeşi Ay Su'nun çalınan kutunu geri getirmek için davuluyla yer altına iner.</p>
-<p><span class="soon">Çıktı: iPhone ve bilgisayar</span> Android ondan sonra gelecek.</p>
-<p><a href="https://apps.apple.com/app/apple-store/id6837274587?pt=128654940&ct=site&mt=8">App Store (iPhone)</a> · <a href="https://erdikoch.itch.io/kam-underworld">itch.io (Windows, Mac, Linux)</a> · <a href="https://gamejolt.com/games/kam-underworld/1126995">Game Jolt (ücretsiz demo)</a> · <a href="https://www.indiedb.com/games/kam-underworld">IndieDB</a></p>
-<div class="hero"><img src="img/kemik-ovasi.jpg" width="1280" height="720" alt="Kemik Ovası: kafatası yığınları ve dev kaburgaların arasında genç kam Tolun"></div>
+<header class="top">
+<a class="brand" href="#"><img src="img/logo.webp" width="600" height="300" alt="KAM"></a>
+<nav aria-label="Site"><a href="#katlar">Katlar</a><a href="#sss">SSS</a><a href="destek.html">Destek</a><a href="en/" hreflang="en" lang="en">English</a></nav>
 </header>
 
-<main>
-<h2>Hikâye</h2>
-<p>Bir gece baskınında Ay Su'nun kutu, insanı hayatta tutan yaşam gücü, koparılıp yer altına götürülür. Tolun obadaki ateşin başından yola çıkar, bir yarıktan aşağı iner ve katlar boyunca dibe doğru ilerler. Yolu Dede Korkut anlatır.</p>
-
-<h2>Oynanış</h2>
-<p>Tolun davul ve tokmakla dövüşür: vurur, atılır, köklerden sallanır, ırmağı salla geçer, kayadan kayaya atlayarak alt kata iner. Her katta yeni bir yetenek bulur ve katın sonundaki boss o yeteneği sınar. Yol üstünde keçe, su arkı ve yankı taşı bulmacaları çıkar. Oyun dokunmatik ekran için yapıldı; dövüşün hepsi iki başparmakla oynanır. Bilgisayarda klavye ya da gamepad ile oynanır.</p>
-
-<h2>Yer altının katları</h2>
-<div class="grid">
-<figure><img src="img/kara-orman.jpg" width="1280" height="720" loading="lazy" alt="Kara Orman: ay ışığında çamlar ve keçe çadır"><figcaption>Kara Orman: Albastı'nın sisi</figcaption></figure>
-<figure><img src="img/tamu-irmagi.jpg" width="1280" height="720" loading="lazy" alt="Tamu Irmağı: söğütler arasında parlayan taş"><figcaption>Tamu Irmağı: Deli Dumrul'un köprüsü</figcaption></figure>
-<figure><img src="img/balbal-esigi.jpg" width="1280" height="720" loading="lazy" alt="Kemik Ovası: sıra sıra balballar"><figcaption>Kemik Ovası: balballar ve ata rüzgârı</figcaption></figure>
+<div class="hero">
+<div class="art"><img src="img/hero-tepegoz.jpg" width="1848" height="851" alt="Genç kam Tolun taş merdivenin başında davul çalıyor; aşağıda tek gözlü Tepegöz uyanıyor" fetchpriority="high"></div>
+<div class="in">
+<h1>KAM: Yer Altına İniş</h1>
+<p class="lead">Türk mitolojisinden esinlenen iki boyutlu bir aksiyon RPG. Genç kam Tolun, kız kardeşi Ay Su'nun çalınan kutunu geri getirmek için davuluyla yer altına iner.</p>
+<div class="cta">
+<a class="btn gold" href="https://apps.apple.com/app/apple-store/id6837274587?pt=128654940&amp;ct=site&amp;mt=8">App Store'dan indir</a>
+<a class="btn ghost" href="https://erdikoch.itch.io/kam-underworld">PC: Windows, Mac, Linux</a>
+</div>
+<ul class="chips">
+<li>İlk kat ücretsiz</li><li>Reklam yok</li><li>Türkçe ve İngilizce</li><li><a href="https://gamejolt.com/games/kam-underworld/1126995">Game Jolt</a></li><li><a href="https://www.indiedb.com/games/kam-underworld">IndieDB</a></li>
+</ul>
+</div>
 </div>
 
-<h2>Sık sorulanlar</h2>
-<dl>
-<dt>KAM nedir?</dt>
-<dd>KAM, Türk mitolojisinden esinlenen, yandan görünümlü iki boyutlu bir aksiyon RPG'dir. Bağımsız olarak Türkiye'de geliştiriliyor.</dd>
-<dt>Kam kimdir?</dt>
-<dd>Kam, Türk halklarının geleneğinde ruhlar dünyasıyla insanlar arasında aracılık eden kişidir; Batı dillerinde "şaman" diye bilinir. Oyunun kahramanı Tolun genç bir kamdır.</dd>
-<dt>Kut nedir?</dt>
-<dd>Türk inançlarında kut, insanı hayatta ve ayakta tutan yaşam gücüdür. Oyunda Ay Su'nun kutu çalınır ve Tolun onu geri getirmeye çalışır.</dd>
-<dt>Oyundaki yaratıklar nereden geliyor?</dt>
-<dd>Albastı, Deli Dumrul ve Tepegöz Türk halk anlatılarından gelir. Öteki yaratıklar Altay, Saha, Tuva ve Hakas anlatılarından alınmıştır; birkaçı oyunun kendi icadıdır. Oyun içindeki defter hangisinin nereden geldiğini yazar.</dd>
-<dt>Hangi platformlarda oynanır?</dt>
-<dd>iPhone (App Store) ve bilgisayar: Windows, Mac ve Linux (itch.io; ücretsiz demo Game Jolt ve IndieDB'de de var). Android sonra gelecek. Oyun Türkçe ve İngilizce.</dd>
-<dt>Ücretli mi?</dt>
-<dd>İlk kat ücretsiz ve reklamsız. Bölümün geri kalanı tek bir ödemeyle açılır. Abonelik, reklam ve ganimet kutusu yok. iPhone'da oyun parası köz küçük paketlerle de satılır; dükkândaki eşyalar yine kat kat açılır, para yalnız onları daha erken almayı sağlar. Bilgisayarda tam oyun itch.io'da 6,99 $; Şubat 2027'de gelecek Bölüm 2 de dahil.</dd>
-</dl>
+<main>
+<section>
+<div class="feats">
+<div class="feat"><b>Davulla dövüş</b><p>Vur, atıl, köklerden sallan, ırmağı salla geç. Her kat yeni bir yetenek verir, katın sonundaki boss onu sınar.</p></div>
+<div class="feat"><b>Bulmacalar</b><p>Keçe, örs, damga ve denge kolu bulmacaları yolu açar.</p></div>
+<div class="feat"><b>Kaynağı belli mitoloji</b><p>Oyun içindeki defter her yaratığın hangi halkın anlatısından geldiğini yazar.</p></div>
+<div class="feat"><b>Dokunmatik için yapıldı</b><p>Dövüşün hepsi iki başparmakla oynanır; sol el düzeni ve üç zorluk var. Bilgisayarda klavye ya da gamepad.</p></div>
+</div>
+</section>
 
-<h2>Anlatılar üzerine bir not</h2>
+<section class="story">
+<div>
+<h2><small>Hikâye</small>Dokuz gün, bir davul, bir kardeş</h2>
+<p>Bir gece baskınında Ay Su'nun kutu, insanı hayatta tutan yaşam gücü, koparılıp yer altına götürülür. Tolun obadaki ateşin başından yola çıkar, bir yarıktan aşağı iner ve katlar boyunca dibe doğru ilerler. Yolu Dede Korkut anlatır.</p>
+</div>
+<img src="img/albasti.jpg" width="1200" height="553" loading="lazy" alt="Tolun sisli ormanda davulunu çalıyor; karşısında Albastı'nın soluk silueti">
+</section>
+
+<section id="katlar">
+<h2><small>Bölüm 1</small>Yer altının katları</h2>
+<div class="floors">
+<figure class="floor"><img src="img/kat1.jpg" width="640" height="800" loading="lazy" alt="Kara Orman: ay ışığında sisli ormanda davul çalan Tolun"><figcaption><span>1. KAT</span><b>Kara Orman</b>Albastı'nın sisi</figcaption></figure>
+<figure class="floor"><img src="img/kat2.jpg" width="640" height="800" loading="lazy" alt="Tamu Irmağı: salın üstünde Tolun, uzakta köprüde Deli Dumrul"><figcaption><span>2. KAT</span><b>Tamu Irmağı</b>Deli Dumrul'un köprüsü</figcaption></figure>
+<figure class="floor"><img src="img/kat3.jpg" width="640" height="800" loading="lazy" alt="Kemik Ovası: dev kaburgalar ve balballar arasında Tolun, arkada Tepegöz"><figcaption><span>3. KAT</span><b>Kemik Ovası</b>Tepegöz ve balballar</figcaption></figure>
+<figure class="floor"><img src="img/kat4.jpg" width="640" height="800" loading="lazy" alt="Demir Dağlar: kayalıkta Tolun, gökte Yelbegen'in taştan yüzü"><figcaption><span>4. KAT</span><b>Demir Dağlar</b>Yelbegen</figcaption></figure>
+</div>
+<p class="note">Kat görselleri tanıtım çizimleridir; oyundan kareler aşağıda.</p>
+</section>
+
+<section>
+<h2><small>Oyundan</small>Ekran görüntüleri</h2>
+<div class="shots">
+<img src="img/ss-tr-01.jpg" width="1100" height="506" loading="lazy" alt="Kemik Ovası'nda dev kaburgaların altında Tolun">
+<img src="img/ss-tr-02.jpg" width="1100" height="506" loading="lazy" alt="Irmak kıyısında Deli Dumrul ile dövüş">
+<img src="img/ss-tr-03.jpg" width="1100" height="506" loading="lazy" alt="Köklerle sarılı yarıktan yer altına iniş">
+<img src="img/ss-tr-04.jpg" width="1100" height="506" loading="lazy" alt="Kara Orman'da Albastı'nın sisi">
+<img src="img/ss-tr-05.jpg" width="1100" height="506" loading="lazy" alt="Kara ırmağı parlayan taşla geçen Tolun">
+<img src="img/ss-tr-06.jpg" width="1100" height="506" loading="lazy" alt="Keçe bulmacası: aynı desenden üçü">
+<img src="img/ss-tr-07.jpg" width="1100" height="506" loading="lazy" alt="Kamın defteri: gelişim ekranı">
+<img src="img/ss-tr-08.jpg" width="1100" height="506" loading="lazy" alt="Balballar arasında dokunmatik düğmelerle oynanış">
+</div>
+<p class="hint">Kaydırarak bak →</p>
+</section>
+
+<section id="sss">
+<h2><small>SSS</small>Sık sorulanlar</h2>
+<details open><summary>KAM nedir?</summary><p>KAM, Türk mitolojisinden esinlenen, yandan görünümlü iki boyutlu bir aksiyon RPG'dir. Bağımsız olarak Türkiye'de geliştiriliyor.</p></details>
+<details><summary>Kam kimdir?</summary><p>Kam, Türk halklarının geleneğinde ruhlar dünyasıyla insanlar arasında aracılık eden kişidir; Batı dillerinde "şaman" diye bilinir. Oyunun kahramanı Tolun genç bir kamdır.</p></details>
+<details><summary>Kut nedir?</summary><p>Türk inançlarında kut, insanı hayatta ve ayakta tutan yaşam gücüdür. Oyunda Ay Su'nun kutu çalınır ve Tolun onu geri getirmeye çalışır.</p></details>
+<details><summary>Oyundaki yaratıklar nereden geliyor?</summary><p>Albastı, Deli Dumrul ve Tepegöz Türk halk anlatılarından gelir. Öteki yaratıklar Altay, Saha, Tuva ve Hakas anlatılarından alınmıştır; birkaçı oyunun kendi icadıdır. Oyun içindeki defter hangisinin nereden geldiğini yazar.</p></details>
+<details><summary>Hangi platformlarda oynanır?</summary><p>iPhone (App Store) ve bilgisayar: Windows, Mac ve Linux (itch.io; ücretsiz demo Game Jolt ve IndieDB'de de var). Android sonra gelecek. Oyun Türkçe ve İngilizce.</p></details>
+<details><summary>Ücretli mi?</summary><p>İlk kat ücretsiz ve reklamsız. Bölümün geri kalanı tek bir ödemeyle açılır. Abonelik, reklam ve ganimet kutusu yok. iPhone'da oyun parası köz küçük paketlerle de satılır; dükkândaki eşyalar yine kat kat açılır, para yalnız onları daha erken almayı sağlar. Bilgisayarda tam oyun itch.io'da 6,99 $; Şubat 2027'de gelecek Bölüm 2 de dahil.</p></details>
+</section>
+
+<section>
+<h2><small>Saygıyla</small>Anlatılar üzerine bir not</h2>
 <p>Oyun Altay, Saha, Tuva, Hakas ve Oğuz anlatılarından besleniyor; bu gelenekler bugün de yaşıyor. Oyundaki kurallar oyun için kuruldu, gerçek bir inancı ya da ayini anlatmaz. Yanlış ya da eksik bir şey görürsen <a href="destek.html">bize yaz</a>.</p>
+</section>
+
+<div class="end">
+<h2>Davulunu al, aşağı in.</h2>
+<div class="cta">
+<a class="btn gold" href="https://apps.apple.com/app/apple-store/id6837274587?pt=128654940&amp;ct=site&amp;mt=8">App Store'dan indir</a>
+<a class="btn ghost" href="https://erdikoch.itch.io/kam-underworld">PC'de ücretsiz demo</a>
+</div>
+</div>
 </main>
 
-<footer>KAM © 2026 Erdi Koç. Tüm hakları saklıdır.</footer>
-</div>
+<footer><span>KAM © 2026 Erdi Koç. Tüm hakları saklıdır.</span><span><a href="destek.html">Destek</a> · <a href="gizlilik.html">Gizlilik</a> · <a href="kosullar.html">Koşullar</a> · <a href="https://www.instagram.com/kamunderworld.game/">Instagram</a></span></footer>
 </body>
 </html>
