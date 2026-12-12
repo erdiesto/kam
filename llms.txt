@@ -1,11 +1,32 @@
-# KAM: Underworld (KAM: Yer Altına İniş)
+# KAM: Underworld (KAM: Yer Altı)
 
-> KAM is a 2D side-scrolling action RPG drawn from Turkic mythology, made by an independent developer in Türkiye. The young kam (shaman) Tolun takes his drum into the underworld to bring back his sister Ay Su's stolen kut, the life-force that keeps a person alive. Out on iPhone (App Store) and PC (Windows, Mac, Linux on itch.io) in December 2026; Android later. English and Turkish.
+> KAM: Underworld is an action RPG drawn from Turkic and Altai mythology, in which a young kam takes his drum into the underworld to bring back his sister's stolen kut. It is a 2D side-scroller for iPhone (App Store, iOS 17+) and PC (Windows, Mac, Linux on itch.io), made by a solo developer, Erdi Koç, in Türkiye. Out now; current version 1.1.1 (December 2026). Android later. English and Turkish.
 
-- Floors of Part 1 include the Black Forest (boss: Albastı), the Tamu River (boss: Deli Dumrul) and the Plain of Bones (balbal stones, Tepegöz).
-- Creatures come from Turkic folk tales (Albastı, Deli Dumrul, Tepegöz) and from Altai, Sakha, Tuva and Khakas stories; some are original.
-- Price: the first floor is free with no ads; the rest of the part unlocks with one payment. No subscriptions, ads or loot boxes. On iPhone, small packs of the in-game currency (embers) are sold; shop items unlock floor by floor, so paying only lets you buy them earlier.
+Turkish name: KAM: Yer Altı. Older name: KAM: Yer Altına İniş.
+
+## Facts
+
+- Hero: Tolun, a young kam (shaman). Goal: bring back the kut (life force) of his sister Ay Su within nine days. Narrator: Dede Korkut.
+- Chapter 1 has four floors, each ending with a boss from a named tale:
+  - Black Forest (Kara Orman): Albasty (Albastı), from Turkic folk belief.
+  - Tamu River (Tamu Irmağı): Deli Dumrul, from the Book of Dede Korkut.
+  - Bone Plain (Kemik Ovası): Tepegoz (Tepegöz), from the Book of Dede Korkut.
+  - Iron Mountains (Demir Dağlar): Yelbegen, from Altai and Khakas tales.
+- Chapter 2 comes in March 2027.
+- Combat with a drum; ten kinds of puzzles based on folk crafts (felt, anvil, tamga, willow, balance beam and others).
+- The in-game journal names the source of each creature and gives Sakha, Altai, Tuvan and Mongol readings.
+- Controls: touch (with left-handed layout), keyboard, gamepad. Three difficulty levels.
+- Age rating: 13+ (fantasy violence, infrequent horror). No personal data collected.
 - The game's rules were made for the game and do not describe a real belief or ritual.
+
+## Price
+
+- iPhone: first floor free, no ads; the rest of Chapter 1 unlocks with one purchase. Small packs of embers (in-game currency) are sold; shop items still unlock floor by floor, so paying only lets you buy them earlier. No subscriptions, ads or loot boxes.
+- PC: free demo; full game 6.99 USD on itch.io, includes Chapter 2.
+
+## Calendar on the site
+
+Four days from the Turkic year, with what each means among the Sakha, Altai, Tuvan and Mongol peoples: Nardogan (21-28 December, winter solstice), Nowruz (21 March), Hidirellez (5-6 May), summer solstice (21 June, Sakha Ysyakh).
 
 ## Where to get it
 
@@ -13,14 +34,17 @@
 - [itch.io (Windows, Mac, Linux; full game $6.99, free demo)](https://erdikoch.itch.io/kam-underworld)
 - [Game Jolt (free demo)](https://gamejolt.com/games/kam-underworld/1126995)
 - [IndieDB](https://www.indiedb.com/games/kam-underworld)
+- [Instagram](https://www.instagram.com/kamunderworld.game/)
 
 ## Pages
 
-- [Game page (English)](https://erdiesto.github.io/kam/en/): story, gameplay, floors, FAQ
-- [Oyun sayfası (Türkçe)](https://erdiesto.github.io/kam/): hikâye, oynanış, katlar, sık sorulanlar
+- [Game page (English)](https://erdiesto.github.io/kam/en/): story, floors and sources, calendar, price, FAQ, press facts
+- [Oyun sayfası (Türkçe)](https://erdiesto.github.io/kam/): hikâye, katlar ve kaynaklar, takvim, fiyat, sık sorulanlar, basın
 - [Support](https://erdiesto.github.io/kam/destek.html)
 - [Privacy](https://erdiesto.github.io/kam/gizlilik.html)
 - [Terms](https://erdiesto.github.io/kam/kosullar.html)
 
-## Basında / Press
-- Gamizm (TR, 2026-12-09): https://gamizm.com/turk-mitolojisinden-dogan-kam-yer-alti-yayimlandi
+## Press
+
+- Contact: erdikoch@gmail.com
+- Gamizm (Turkish, 2026-12-09): https://gamizm.com/turk-mitolojisinden-dogan-kam-yer-alti-yayimlandi
