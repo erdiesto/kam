@@ -206,6 +206,11 @@ footer a{display:inline-flex;align-items:center;min-height:var(--tap);color:var(
 .upd{color:var(--muted);font-size:.85rem}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hero picture img{transform:none}.gal img{transition:none}}
 </style>
+<link rel="stylesheet" href="cinematic.css">
+<link rel="stylesheet" href="enhance.css">
+<link rel="stylesheet" href="lore.css">
+<script defer src="cinematic.js"></script>
+<script defer src="enhance.js"></script>
 </head>
 <body>
 <a class="skip" href="#ana">İçeriğe geç</a>
@@ -249,6 +254,21 @@ footer a{display:inline-flex;align-items:center;min-height:var(--tap);color:var(
 <li><b>İki başparmak yeter</b><span>Dövüşün hepsi dokunmatikle oynanır; sol el düzeni ve üç zorluk var. Bilgisayarda klavye ya da gamepad.</span></li>
 </ul>
 </div>
+</section>
+
+
+<section class="cinema" data-cinema aria-labelledby="cinema-heading">
+<p class="lore-kicker">KAT KAT KEŞFET</p>
+<h2 id="cinema-heading">Yer altının dört katı</h2>
+<div class="cinema-stage">
+<img class="cinema-image" src="img/kat1.jpg" alt="Kara Orman" loading="lazy">
+<div class="cinema-copy"><p class="cinema-index">01</p><h3 class="cinema-title">Kara Orman</h3><p class="cinema-description">Ay ışığında köklerin birbirine köprü olduğu sisli orman. Albastı’nın izleri burada.</p></div>
+</div>
+<div class="cinema-tabs" aria-label="Yer altının dört katı"><button type="button" data-image="img/kat1.jpg" data-alt="Kara Orman" data-title="Kara Orman" data-description="Ay ışığında köklerin birbirine köprü olduğu sisli orman. Albastı’nın izleri burada." data-index="01">Kara Orman</button><button type="button" data-image="img/kat2.jpg" data-alt="Tamu Irmağı" data-title="Tamu Irmağı" data-description="Kara suyu salla geç, köprünün başında Deli Dumrul ile karşılaş." data-index="02">Tamu Irmağı</button><button type="button" data-image="img/kat3.jpg" data-alt="Kemik Ovası" data-title="Kemik Ovası" data-description="Dev kaburgaların ve balbalların arasında Tepegöz bekliyor." data-index="03">Kemik Ovası</button><button type="button" data-image="img/kat4.jpg" data-alt="Demir Dağlar" data-title="Demir Dağlar" data-description="Lav çatlaklı kayaların ardında Yelbegen’in çok başlı gölgesi yükseliyor." data-index="04">Demir Dağlar</button></div>
+</section>
+<section class="wrap lore" aria-labelledby="lore-heading">
+<div class="lore-card"><img src="img/hero-tepegoz.jpg" alt="Tepegöz’ün tek gözü" loading="lazy">
+<div><p class="lore-kicker">ANLATILAR VE KAYNAKLAR</p><h2 id="lore-heading">KAM evreni</h2><p>Tolun’un yolculuğu, Ay Su’nun yaşam gücü olan kutu geri alma çabasıyla başlar. Dede Korkut ona yolu anlatır. Oyunun defteri, karşılaştığın varlıkların hangi anlatılardan esinlendiğini de kaydeder.</p><a href="#katlar">Katları keşfet →</a></div></div>
 </section>
 
 <section id="galeri" class="wrap" aria-labelledby="galeri-b">

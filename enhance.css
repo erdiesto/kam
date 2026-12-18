@@ -1,0 +1,13 @@
+.kam-progress{position:fixed;top:0;left:0;height:3px;width:100%;transform:scaleX(0);transform-origin:left;background:linear-gradient(90deg,#3fd0c4,#e0b04a);z-index:30;pointer-events:none}
+.kam-nav-toggle{display:none}
+.kam-reveal{opacity:0;transform:translateY(18px);transition:opacity .55s ease,transform .55s ease}
+.kam-reveal.kam-visible{opacity:1;transform:none}
+@media(max-width:860px){
+.kam-nav-toggle{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;margin-left:auto;border:1px solid #3fd0c4;border-radius:12px;background:#112428;color:#ece3cf;font:600 1rem system-ui;cursor:pointer}
+.top.kam-nav-open nav{display:flex;position:absolute;top:100%;left:12px;right:12px;margin:0;flex-direction:column;gap:0;background:#112428;border:1px solid #34504c;border-radius:14px;padding:12px 20px;box-shadow:0 16px 40px #0007}
+.top.kam-nav-open nav a:not(.lang){display:flex}
+}
+@media(prefers-reduced-motion:reduce){.kam-reveal{opacity:1;transform:none;transition:none}}
+/* The depth rail labels only the current location. */
+.rail b{display:none}
+.rail b.kam-current{display:block;top:calc(var(--d)*100%)!important}
